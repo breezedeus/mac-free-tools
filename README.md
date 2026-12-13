@@ -1,53 +1,90 @@
 # Mac Free Tools
 
-[中文](#中文) · [English](#english) · [所有版本 / All releases](https://github.com/breezedeus/mac-free-tools/releases)
+[中文](#中文) · [English](#english) · [历史版本 / All releases](https://github.com/breezedeus/mac-free-tools/releases)
+
+| 应用 · App | macOS | 免费下载 · Free download |
+| :--- | :--- | :--- |
+| <img src="assets/framememo.png" width="32" alt="" align="middle"> **[帧记 FrameMemo](https://framememo.breezedeus.com/)** | 15+ | [v0.3.2 Preview · ZIP][memo] |
+| <img src="assets/framepdf.png" width="32" alt="" align="middle"> **[帧阅 FramePDF](https://p2t.breezedeus.com/tools/framepdf)** | 14+ | [v0.8.2 · ZIP][pdf] |
 
 ## 中文
 
-两款应用均免费，支持 Apple 芯片和 Intel Mac。本仓库提供安装包和 SHA-256 校验文件，不包含应用源码。
+### 帧记 · 把屏幕上的内容变成可搜索的笔记
 
-### [帧记 FrameMemo](https://framememo.breezedeus.com/)
+开会时，主讲人正要翻页，你还没抄完要点。按 **⌃⌘3** 框住幻灯片。帧记会在 Mac 上识别文字，放进一张悬浮笔记。你可以直接改字、补一句自己的想法，再接着听。
 
-把屏幕上的一段文字截下来，帧记会在 Mac 上识别文字，放进可编辑的 Markdown 笔记。你也可以插入录音、写日记，再按日期、类别或关键词找回记录。
+![会议幻灯片旁的帧记悬浮笔记](assets/framememo-preview.jpg)
 
-**macOS 15 及以上** · [下载 v0.3.2 Preview（ZIP）](https://github.com/breezedeus/mac-free-tools/releases/download/framememo-v0.3.2/FrameMemo-0.3.2-universal-preview.zip) · [版本说明与校验文件](https://github.com/breezedeus/mac-free-tools/releases/tag/framememo-v0.3.2)
+- **想保留原图？** 按 **⌃⌘2** 截下图表，和文字放在一起。只想随手写两句，按 **⌥ 空格** 就能唤出笔记。
+- **只记得会上说过的一句话？** 在笔记里插入录音，转写完成后就能按关键词找到那段话，点开重听。
+- **想换个编辑器？** 笔记是本地 Markdown 文件，图片和录音保存在同一个资料库里。也可以通过 iCloud Drive 在多台 Mac 间同步。
 
-**Preview 版**已启用本地诊断日志。
+[帧记官网](https://framememo.breezedeus.com/) · [下载 Preview 版][memo] · [更新说明与校验文件][memo-notes]
 
-### [帧阅 FramePDF](https://p2t.breezedeus.com/tools/framepdf)
+### 帧阅 · 把读论文时的思路留在原文旁边
 
-左右分屏对照两份 PDF，选中文字就能翻译、朗读或高亮。想记下思路时，可以贴便签，或插入空白页粘贴截图。分享前还能整理页面、编辑目录、压缩文件或给副本加密。
+读到一张值得细看的图，页边却写不下推导过程。按 **⇧⌘N** 在这页后面插入空白页，用 **⌘V** 粘贴图表截图，再加上文字和箭头。下次翻到这里，原文和思路就在前后两页。
 
-**macOS 14 及以上** · [下载 v0.8.2（ZIP）](https://github.com/breezedeus/mac-free-tools/releases/download/framepdf-v0.8.2/FramePDF-v0.8.2-macOS.zip) · [版本说明与校验文件](https://github.com/breezedeus/mac-free-tools/releases/tag/framepdf-v0.8.2)
+![帧阅选词工具栏](assets/framepdf-preview.png)
 
-此版本使用临时签名，未经 Apple 公证。整页和全文翻译需要 macOS 15 或更高版本及相应语言包。
+*帧阅界面示意图*
 
-### 安装
+- **对照新旧两稿。** 并排打开两份 PDF，让两边同步滚动。两稿页码错开时，关掉联动，各自翻到要看的段落。
+- **读外文资料。** 选中一句话就能翻译、朗读或高亮。按 **⇧⌘F** 可以同时搜索所有已打开的 PDF。
+- **整理读书笔记。** 按颜色或页码筛出重点，把高亮原文和批注导出成 Markdown。分享文档前，还可以合并页面、编辑目录，另存压缩或加密副本。
 
-下载所选应用的 ZIP，解压后把其中的 .app 拖入「应用程序」文件夹。需要验证下载文件时，请查看对应版本说明中的 SHA-256 命令。
+[帧阅官网](https://p2t.breezedeus.com/tools/framepdf) · [下载帧阅][pdf] · [更新说明与校验文件][pdf-notes]
+
+### 安装前请看
+
+两款应用均支持 Apple 芯片和 Intel Mac。下载 ZIP，解压后将应用拖入「应用程序」文件夹。
+
+- 帧记 Preview 版启用了本地诊断日志。
+- 帧阅 v0.8.2 使用临时签名，未经 Apple 公证。整页和全文翻译需要 macOS 15 或更高版本及相应语言包。
 
 ---
 
 ## English
 
-Both apps are free and run on Apple silicon and Intel Macs. This repository distributes app downloads and SHA-256 checksums only. Application source code is not included.
+### FrameMemo · Turn screen captures into searchable notes
 
-### [FrameMemo](https://framememo.breezedeus.com/)
+The presenter is about to change slides, and you’re still copying the first bullet. Press **Control–Command–3** and drag over the slide. FrameMemo recognizes the text on your Mac and puts it in a floating note. Edit a line, add your own take, and get back to listening.
 
-Capture text from your screen and turn it into an editable Markdown note with on-device OCR. Add a voice recording, keep a daily journal, and find notes by date, category, or keyword.
+![A floating FrameMemo note beside a presentation](assets/framememo-preview.jpg)
 
-**macOS 15 or later** · [Download v0.3.2 Preview (ZIP)](https://github.com/breezedeus/mac-free-tools/releases/download/framememo-v0.3.2/FrameMemo-0.3.2-universal-preview.zip) · [Release notes and checksum](https://github.com/breezedeus/mac-free-tools/releases/tag/framememo-v0.3.2)
+- **Keep the diagram, too.** Press **Control–Command–2** to capture an image alongside your notes. For a quick thought, **Option–Space** brings up a note wherever you are.
+- **Find a quote by the words you remember.** Record audio inside a note. Once it’s transcribed, search for a phrase and play back the original recording.
+- **Use your favorite editor.** Notes live on your Mac as Markdown files, with images and audio in the same library. You can sync the library across Macs using iCloud Drive.
 
-**Preview build** with local diagnostic logging enabled.
+[FrameMemo website](https://framememo.breezedeus.com/) · [Download Preview][memo] · [Release notes and checksum][memo-notes]
 
-### [FramePDF](https://p2t.breezedeus.com/tools/framepdf)
+### FramePDF · Keep your thinking next to the paper
 
-Compare two PDFs side by side with synchronized scrolling. Select text to translate it, hear it read aloud, or highlight it. Add sticky notes or paste screenshots onto a blank page. Before sharing, rearrange pages, edit the outline, or save a compressed or password-protected copy.
+Sometimes a margin is too narrow to work through a figure. Press **Shift–Command–N** to insert a blank page right after it. Paste a screenshot with **Command–V**, then add text and arrows. The next time you open the paper, your reasoning is one page away from the figure.
 
-**macOS 14 or later** · [Download v0.8.2 (ZIP)](https://github.com/breezedeus/mac-free-tools/releases/download/framepdf-v0.8.2/FramePDF-v0.8.2-macOS.zip) · [Release notes and checksum](https://github.com/breezedeus/mac-free-tools/releases/tag/framepdf-v0.8.2)
+![FramePDF text selection toolbar](assets/framepdf-preview.png)
 
-This build is ad hoc signed and has not been notarized by Apple. Page and document translation require macOS 15 or later and the relevant language packs.
+*FramePDF interface illustration*
 
-### Installation
+- **Compare drafts.** Open two PDFs side by side and scroll them together. Turn off linked scrolling when the same section lands on different pages.
+- **Read across languages.** Select a sentence to translate it, hear it aloud, or highlight it. Press **Shift–Command–F** to search every PDF you have open.
+- **Collect your highlights.** Filter by color or page and export passages and notes to Markdown. Before sharing, merge PDFs, edit the outline, or save a compressed or password-protected copy.
 
-Download the ZIP for your app, unzip it, and drag the .app into Applications. To verify the download, follow the SHA-256 instructions in the release notes.
+[FramePDF website](https://p2t.breezedeus.com/tools/framepdf) · [Download FramePDF][pdf] · [Release notes and checksum][pdf-notes]
+
+### Before you install
+
+Both apps run on Apple silicon and Intel Macs. Unzip the download and drag the app into Applications.
+
+- FrameMemo Preview has local diagnostic logging enabled.
+- FramePDF v0.8.2 is ad hoc signed and has not been notarized by Apple. Page and document translation require macOS 15 or later and the relevant language packs.
+
+---
+
+本仓库仅分发应用和校验文件，不含应用源码。<br>
+This repository distributes app builds and checksums only. App source code is not included.
+
+[memo]: https://github.com/breezedeus/mac-free-tools/releases/download/framememo-v0.3.2/FrameMemo-0.3.2-universal-preview.zip
+[pdf]: https://github.com/breezedeus/mac-free-tools/releases/download/framepdf-v0.8.2/FramePDF-v0.8.2-macOS.zip
+[memo-notes]: https://github.com/breezedeus/mac-free-tools/releases/tag/framememo-v0.3.2
+[pdf-notes]: https://github.com/breezedeus/mac-free-tools/releases/tag/framepdf-v0.8.2
