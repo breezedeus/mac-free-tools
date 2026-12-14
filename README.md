@@ -4,20 +4,20 @@
 
 | 应用 · App | 用途 · What it does | macOS | 免费下载 · Free download |
 | :--- | :--- | :--- | :--- |
-| <img src="assets/framememo.png" width="32" alt="" align="middle"> **[帧记 FrameMemo](https://framememo.breezedeus.com/)** | 截图识字、录音转写与笔记整理<br>Take notes from screenshots and audio recordings | 15+ | [v0.3.2 Preview · ZIP][memo] |
+| <img src="assets/framememo.png" width="32" alt="" align="middle"> **[帧记 FrameMemo](https://framememo.breezedeus.com/)** | Mac 桌面便签的升级版<br>An upgrade to the Mac Stickies experience | 15+ | [v0.3.2 Preview · ZIP][memo] |
 | <img src="assets/framepdf.png" width="32" alt="" align="middle"> **[帧阅 FramePDF](https://p2t.breezedeus.com/tools/framepdf)** | 阅读、批注和编辑 PDF<br>Read, annotate and edit PDFs | 14+ | [v0.8.2 · ZIP][pdf] |
 
 ## 中文
 
 ### 帧记 FrameMemo
 
-帧记是一款免费的 Mac 快速笔记应用。它能把截图里的文字和录音里的对话转成可编辑、可搜索的 Markdown 笔记，保存在你的 Mac 上。
+**帧记就像是 Mac 自带「便笺」的升级版。** 按 **⌥ 空格** 就能在当前窗口上方唤出一张便签，随手记下想法。你还可以把截图和录音转成文字，日后凭几个关键词就能找回那张便签。
 
 开会时，按 **⌃⌘3** 框选幻灯片，识别出的文字就会出现在悬浮笔记里。你可以直接在旁边写下自己的想法。
 
 ![会议幻灯片旁的帧记悬浮笔记](assets/framememo-preview.jpg)
 
-- **想保留原图？** 按 **⌃⌘2** 截下图表，和文字放在一起。只想随手写两句，按 **⌥ 空格** 就能唤出笔记。
+- **想保留原图？** 按 **⌃⌘2** 截下图表，和文字放在一起。
 - **只记得会上说过的一句话？** 在笔记里插入录音，转写完成后就能按关键词找到那段话，点开重听。
 - **想换个编辑器？** 笔记是本地 Markdown 文件，图片和录音保存在同一个资料库里。也可以通过 iCloud Drive 在多台 Mac 间同步。
 
@@ -52,13 +52,13 @@
 
 ### FrameMemo
 
-FrameMemo is a free note-taking app for Mac. It turns text in screenshots and speech in recordings into editable, searchable Markdown notes stored on your Mac.
+**Think of FrameMemo as a free upgrade to the Stickies experience on Mac.** Press **Option–Space** to jot down a thought in a floating note without leaving the app you’re using. FrameMemo can also turn screenshots and recordings into text, so a few keywords are enough to find the note later.
 
 During a meeting, press **Control–Command–3** and drag over a slide. Its text appears in a floating note where you can add your own thoughts.
 
 ![A floating FrameMemo note beside a presentation](assets/framememo-preview.jpg)
 
-- **Keep the diagram, too.** Press **Control–Command–2** to capture an image alongside your notes. For a quick thought, **Option–Space** brings up a note wherever you are.
+- **Keep the diagram, too.** Press **Control–Command–2** to capture an image alongside your notes.
 - **Find a quote by the words you remember.** Record audio inside a note. Once it’s transcribed, search for a phrase and play back the original recording.
 - **Use your favorite editor.** Notes live on your Mac as Markdown files, with images and audio in the same library. You can sync the library across Macs using iCloud Drive.
 
