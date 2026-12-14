@@ -2,16 +2,18 @@
 
 [中文](#中文) · [English](#english) · [历史版本 / All releases](https://github.com/breezedeus/mac-free-tools/releases)
 
-| 应用 · App | macOS | 免费下载 · Free download |
-| :--- | :--- | :--- |
-| <img src="assets/framememo.png" width="32" alt="" align="middle"> **[帧记 FrameMemo](https://framememo.breezedeus.com/)** | 15+ | [v0.3.2 Preview · ZIP][memo] |
-| <img src="assets/framepdf.png" width="32" alt="" align="middle"> **[帧阅 FramePDF](https://p2t.breezedeus.com/tools/framepdf)** | 14+ | [v0.8.2 · ZIP][pdf] |
+| 应用 · App | 用途 · What it does | macOS | 免费下载 · Free download |
+| :--- | :--- | :--- | :--- |
+| <img src="assets/framememo.png" width="32" alt="" align="middle"> **[帧记 FrameMemo](https://framememo.breezedeus.com/)** | 截图识字、录音转写与笔记整理<br>Take notes from screenshots and audio recordings | 15+ | [v0.3.2 Preview · ZIP][memo] |
+| <img src="assets/framepdf.png" width="32" alt="" align="middle"> **[帧阅 FramePDF](https://p2t.breezedeus.com/tools/framepdf)** | 阅读、批注和编辑 PDF<br>Read, annotate and edit PDFs | 14+ | [v0.8.2 · ZIP][pdf] |
 
 ## 中文
 
-### 帧记 · 把屏幕上的内容变成可搜索的笔记
+### 帧记 FrameMemo
 
-开会时，主讲人正要翻页，你还没抄完要点。按 **⌃⌘3** 框住幻灯片。帧记会在 Mac 上识别文字，放进一张悬浮笔记。你可以直接改字、补一句自己的想法，再接着听。
+帧记是一款免费的 Mac 快速笔记应用。它能把截图里的文字和录音里的对话转成可编辑、可搜索的 Markdown 笔记，保存在你的 Mac 上。
+
+开会时，按 **⌃⌘3** 框选幻灯片，识别出的文字就会出现在悬浮笔记里。你可以直接在旁边写下自己的想法。
 
 ![会议幻灯片旁的帧记悬浮笔记](assets/framememo-preview.jpg)
 
@@ -21,9 +23,11 @@
 
 [帧记官网](https://framememo.breezedeus.com/) · [下载 Preview 版][memo] · [更新说明与校验文件][memo-notes]
 
-### 帧阅 · 把读论文时的思路留在原文旁边
+### 帧阅 FramePDF
 
-读到一张值得细看的图，页边却写不下推导过程。按 **⇧⌘N** 在这页后面插入空白页，用 **⌘V** 粘贴图表截图，再加上文字和箭头。下次翻到这里，原文和思路就在前后两页。
+帧阅是一款免费的 Mac PDF 阅读器和编辑器。你可以边读边翻译、标注和写批注，也可以调整页面顺序、合并多份 PDF，或压缩文件后分享。
+
+读论文时，如果页边写不下推导过程，按 **⇧⌘N** 在当前页后插入空白页，用 **⌘V** 粘贴图表截图，再加上文字和箭头。
 
 ![帧阅选词工具栏](assets/framepdf-preview.png)
 
@@ -46,9 +50,11 @@
 
 ## English
 
-### FrameMemo · Turn screen captures into searchable notes
+### FrameMemo
 
-The presenter is about to change slides, and you’re still copying the first bullet. Press **Control–Command–3** and drag over the slide. FrameMemo recognizes the text on your Mac and puts it in a floating note. Edit a line, add your own take, and get back to listening.
+FrameMemo is a free note-taking app for Mac. It turns text in screenshots and speech in recordings into editable, searchable Markdown notes stored on your Mac.
+
+During a meeting, press **Control–Command–3** and drag over a slide. Its text appears in a floating note where you can add your own thoughts.
 
 ![A floating FrameMemo note beside a presentation](assets/framememo-preview.jpg)
 
@@ -58,9 +64,11 @@ The presenter is about to change slides, and you’re still copying the first bu
 
 [FrameMemo website](https://framememo.breezedeus.com/) · [Download Preview][memo] · [Release notes and checksum][memo-notes]
 
-### FramePDF · Keep your thinking next to the paper
+### FramePDF
 
-Sometimes a margin is too narrow to work through a figure. Press **Shift–Command–N** to insert a blank page right after it. Paste a screenshot with **Command–V**, then add text and arrows. The next time you open the paper, your reasoning is one page away from the figure.
+FramePDF is a free PDF reader and editor for Mac. Translate passages and add highlights or comments as you read, then reorder pages, merge documents or compress a PDF for sharing.
+
+Need more room to work through a figure? Press **Shift–Command–N** to insert a blank page after it. Paste a screenshot with **Command–V**, then add text and arrows.
 
 ![FramePDF text selection toolbar](assets/framepdf-preview.png)
 
