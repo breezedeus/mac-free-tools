@@ -5,8 +5,8 @@
 | 应用 · App | 用途 · What it does | macOS | 免费下载 · Free download |
 | :--- | :--- | :--- | :--- |
 | <img src="assets/framememo.png" width="32" alt="" align="middle"> **[帧记 FrameMemo](https://framememo.breezedeus.com/)** | Mac 桌面便签的升级版<br>An upgrade to the Mac Stickies experience | 15+ | [v0.3.4 Preview · ZIP][memo] |
-| <img src="assets/framepdf.png" width="32" alt="" align="middle"> **[帧阅 FramePDF](https://p2t.breezedeus.com/tools/framepdf)** | 阅读、批注和编辑 PDF<br>Read, annotate and edit PDFs | 14+ | [v0.8.2.1 · ZIP][pdf] |
 | <img src="assets/frameshot.png" width="32" alt="" align="middle"> **[帧拾 FrameShot](https://p2t.breezedeus.com/tools/frameshot)** | 截图、贴图、识别文字和录屏<br>Capture, pin, extract text and record | 14+ | [v0.1.8 · ZIP][shot] |
+| <img src="assets/framepdf.png" width="32" alt="" align="middle"> **[帧阅 FramePDF](https://p2t.breezedeus.com/tools/framepdf)** | 阅读、批注和编辑 PDF<br>Read, annotate and edit PDFs | 14+ | [v0.8.2.1 · ZIP][pdf] |
 
 ## 中文
 
@@ -24,6 +24,16 @@
 
 [帧记官网](https://framememo.breezedeus.com/) · [下载 Preview 版][memo] · [更新说明与校验文件][memo-notes]
 
+### 帧拾 FrameShot
+
+双击 **⌘** 框选屏幕，拖动选区微调范围。把截图标注后复制给同事，或贴在其他窗口上方，边看边操作。还可以截滚动长图、用 Apple 本地文字识别复制图片中的文字，或录制 GIF 和视频。
+
+![帧拾框选论文页面时的截图选区和标注工具栏](assets/frameshot-preview.png)
+
+首次截图需要屏幕录制权限，自动滚动还需辅助功能权限。截图历史默认保存在本机，可在设置中关闭。
+
+[帧拾官网](https://p2t.breezedeus.com/tools/frameshot) · [下载帧拾][shot] · [更新说明与校验文件][shot-notes]
+
 ### 帧阅 FramePDF
 
 帧阅是一款免费的 Mac PDF 阅读器和编辑器。你可以边读边翻译、标注和写批注，也可以调整页面顺序、合并多份 PDF，或压缩文件后分享。
@@ -39,14 +49,6 @@
 - **整理读书笔记。** 按颜色或页码筛出重点，把高亮原文和批注导出成 Markdown。分享文档前，还可以合并页面、编辑目录，另存压缩或加密副本。
 
 [帧阅官网](https://p2t.breezedeus.com/tools/framepdf) · [下载帧阅][pdf] · [更新说明与校验文件][pdf-notes]
-
-### 帧拾 FrameShot
-
-双击 **⌘** 框选屏幕，拖动选区微调范围。把截图标注后复制给同事，或贴在其他窗口上方，边看边操作。还可以截滚动长图、用 Apple 本地文字识别复制图片中的文字，或录制 GIF 和视频。
-
-首次截图需要屏幕录制权限，自动滚动还需辅助功能权限。截图历史默认保存在本机，可在设置中关闭。
-
-[帧拾官网](https://p2t.breezedeus.com/tools/frameshot) · [下载帧拾][shot] · [更新说明与校验文件][shot-notes]
 
 ### 安装前请看
 
@@ -74,6 +76,16 @@ During a meeting, press **Control–Command–3** and drag over a slide. Its tex
 
 [FrameMemo website](https://framememo.breezedeus.com/) · [Download Preview][memo] · [Release notes and checksum][memo-notes]
 
+### FrameShot
+
+Double-tap **Command** to select an area and drag to adjust it. Annotate and copy the screenshot or pin it above your work. Capture scrolling pages, extract text with Apple’s on-device OCR, or record a GIF or video.
+
+![FrameShot capture area and annotation toolbar over a research paper](assets/frameshot-preview.png)
+
+Allow Screen Recording for capture and Accessibility for automatic scrolling. Local screenshot history is on by default and can be disabled in Settings.
+
+[FrameShot website](https://p2t.breezedeus.com/tools/frameshot) · [Download FrameShot][shot] · [Release notes and checksum][shot-notes]
+
 ### FramePDF
 
 FramePDF is a free PDF reader and editor for Mac. Translate passages and add highlights or comments as you read, then reorder pages, merge documents or compress a PDF for sharing.
@@ -89,14 +101,6 @@ Need more room to work through a figure? Press **Shift–Command–N** to insert
 - **Collect your highlights.** Filter by color or page and export passages and notes to Markdown. Before sharing, merge PDFs, edit the outline, or save a compressed or password-protected copy.
 
 [FramePDF website](https://p2t.breezedeus.com/tools/framepdf) · [Download FramePDF][pdf] · [Release notes and checksum][pdf-notes]
-
-### FrameShot
-
-Double-tap **Command** to select an area and drag to adjust it. Annotate and copy the screenshot or pin it above your work. Capture scrolling pages, extract text with Apple’s on-device OCR, or record a GIF or video.
-
-Allow Screen Recording for capture and Accessibility for automatic scrolling. Local screenshot history is on by default and can be disabled in Settings.
-
-[FrameShot website](https://p2t.breezedeus.com/tools/frameshot) · [Download FrameShot][shot] · [Release notes and checksum][shot-notes]
 
 ### Before you install
 
