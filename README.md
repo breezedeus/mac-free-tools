@@ -22,7 +22,7 @@
 - **只记得会上说过的一句话？** 在笔记里插入录音，转写完成后就能按关键词找到那段话，点开重听。
 - **想换个编辑器？** 笔记是本地 Markdown 文件，图片和录音保存在同一个资料库里。也可以通过 iCloud Drive 在多台 Mac 间同步。
 
-[帧记官网](https://framememo.breezedeus.com/) · [下载 Preview 版][memo] · [更新说明与校验文件][memo-notes]
+[帧记官网](https://framememo.breezedeus.com/) · [观看演示（B 站）](https://www.bilibili.com/video/BV12aUWzEEr8) · [下载 Preview 版][memo] · [更新说明与校验文件][memo-notes]
 
 ### 帧拾 FrameShot
 
@@ -34,7 +34,7 @@
 
 首次截图需要屏幕录制权限，自动滚动还需辅助功能权限。截图历史默认保存在本机，可在设置中关闭。
 
-[帧拾官网](https://p2t.breezedeus.com/tools/frameshot) · [下载帧拾][shot] · [更新说明与校验文件][shot-notes]
+[帧拾官网](https://p2t.breezedeus.com/tools/frameshot) · [观看演示（B 站）](https://www.bilibili.com/video/BV1UbUWznEgW) · [下载帧拾][shot] · [更新说明与校验文件][shot-notes]
 
 ### 帧阅 FramePDF
 
@@ -50,7 +50,7 @@
 - **读外文资料。** 选中一句话就能翻译、朗读或高亮。按 **⇧⌘F** 可以同时搜索所有已打开的 PDF。
 - **整理读书笔记。** 按颜色或页码筛出重点，把高亮原文和批注导出成 Markdown。分享文档前，还可以合并页面、编辑目录，另存压缩或加密副本。
 
-[帧阅官网](https://p2t.breezedeus.com/tools/framepdf) · [下载帧阅][pdf] · [更新说明与校验文件][pdf-notes]
+[帧阅官网](https://p2t.breezedeus.com/tools/framepdf) · [观看演示（B 站）](https://www.bilibili.com/video/BV1u4UWzXEjT) · [下载帧阅][pdf] · [更新说明与校验文件][pdf-notes]
 
 ### 安装前请看
 
@@ -76,7 +76,7 @@ During a meeting, press **Control–Command–3** and drag over a slide. Its tex
 - **Find a quote by the words you remember.** Record audio inside a note. Once it’s transcribed, search for a phrase and play back the original recording.
 - **Use your favorite editor.** Notes live on your Mac as Markdown files, with images and audio in the same library. You can sync the library across Macs using iCloud Drive.
 
-[FrameMemo website](https://framememo.breezedeus.com/) · [Download Preview][memo] · [Release notes and checksum][memo-notes]
+[FrameMemo website](https://framememo.breezedeus.com/) · [Watch demo on YouTube](https://youtu.be/lEbqTwie8I0) · [Download Preview][memo] · [Release notes and checksum][memo-notes]
 
 ### FrameShot
 
@@ -88,7 +88,7 @@ Double-tap **Command** to select an area and drag to adjust it. Annotate and cop
 
 Allow Screen Recording for capture and Accessibility for automatic scrolling. Local screenshot history is on by default and can be disabled in Settings.
 
-[FrameShot website](https://p2t.breezedeus.com/tools/frameshot) · [Download FrameShot][shot] · [Release notes and checksum][shot-notes]
+[FrameShot website](https://p2t.breezedeus.com/tools/frameshot) · [Watch demo on YouTube](https://youtu.be/FJkbH-W0UrY) · [Download FrameShot][shot] · [Release notes and checksum][shot-notes]
 
 ### FramePDF
 
@@ -104,7 +104,7 @@ Need more room to work through a figure? Press **Shift–Command–N** to insert
 - **Read across languages.** Select a sentence to translate it, hear it aloud, or highlight it. Press **Shift–Command–F** to search every PDF you have open.
 - **Collect your highlights.** Filter by color or page and export passages and notes to Markdown. Before sharing, merge PDFs, edit the outline, or save a compressed or password-protected copy.
 
-[FramePDF website](https://p2t.breezedeus.com/tools/framepdf) · [Download FramePDF][pdf] · [Release notes and checksum][pdf-notes]
+[FramePDF website](https://p2t.breezedeus.com/tools/framepdf) · [Watch demo on YouTube](https://youtu.be/E6Mz3xpKgwY) · [Download FramePDF][pdf] · [Release notes and checksum][pdf-notes]
 
 ### Before you install
 
