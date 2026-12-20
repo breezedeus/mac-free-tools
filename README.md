@@ -4,9 +4,9 @@
 
 | 应用 · App | 用途 · What it does | macOS | 免费下载 · Free download |
 | :--- | :--- | :--- | :--- |
-| <img src="assets/framememo.png" width="32" alt="" align="middle"> **[帧记 FrameMemo](https://framememo.breezedeus.com/)** | Mac 桌面便签的升级版<br>An upgrade to the Mac Stickies experience | 15+ | [v0.3.4 Preview · ZIP][memo] |
-| <img src="assets/frameshot.png" width="32" alt="" align="middle"> **[帧拾 FrameShot](https://p2t.breezedeus.com/tools/frameshot)** | 截图、贴图、识别文字和录屏<br>Capture, pin, extract text and record | 14+ | [v0.1.8 · ZIP][shot] |
-| <img src="assets/framepdf.png" width="32" alt="" align="middle"> **[帧阅 FramePDF](https://p2t.breezedeus.com/tools/framepdf)** | 阅读、批注和编辑 PDF<br>Read, annotate and edit PDFs | 14+ | [v0.8.2.1 · ZIP][pdf] |
+| <img src="assets/framememo.png" width="32" alt="" align="middle"> **[帧记 FrameMemo](https://framememo.breezedeus.com/)** | Mac 桌面便签的升级版<br>An upgrade to the Mac Stickies experience | 15+ | [v0.3.4 Preview · DMG][memo] |
+| <img src="assets/frameshot.png" width="32" alt="" align="middle"> **[帧拾 FrameShot](https://p2t.breezedeus.com/tools/frameshot)** | 截图、贴图、识别文字和录屏<br>Capture, pin, extract text and record | 14+ | [v0.1.8 · DMG][shot] |
+| <img src="assets/framepdf.png" width="32" alt="" align="middle"> **[帧阅 FramePDF](https://p2t.breezedeus.com/tools/framepdf)** | 阅读、批注和编辑 PDF<br>Read, annotate and edit PDFs | 14+ | [v0.8.2.1 · DMG][pdf] |
 
 ## 中文
 
@@ -54,7 +54,7 @@
 
 ### 安装前请看
 
-三款应用均支持 Apple 芯片和 Intel Mac。下载 ZIP，解压后将应用拖入「应用程序」文件夹。
+三款应用均支持 Apple 芯片和 Intel Mac。打开 DMG，将应用拖入「应用程序」文件夹。
 
 - 帧拾使用 Developer ID 签名，未经 Apple 公证。
 - 帧记 Preview 版使用临时签名，未经 Apple 公证，启用了本地诊断日志。
@@ -108,7 +108,7 @@ Need more room to work through a figure? Press **Shift–Command–N** to insert
 
 ### Before you install
 
-All three apps run on Apple silicon and Intel Macs. Unzip the download and drag the app into Applications.
+All three apps run on Apple silicon and Intel Macs. Open the DMG and drag the app into Applications.
 
 - FrameShot is signed with Developer ID and is not notarized.
 - FrameMemo Preview is ad hoc signed, is not notarized and has local diagnostic logging enabled.
@@ -119,9 +119,9 @@ All three apps run on Apple silicon and Intel Macs. Unzip the download and drag 
 本仓库仅分发应用和校验文件，不含应用源码。<br>
 This repository distributes app builds and checksums only. App source code is not included.
 
-[memo]: https://raw.githubusercontent.com/breezedeus/mac-free-tools/9cd86c5ed1639ef3bea1d8330c93f2e1257d9fa1/FrameMemo-0.3.4-universal-preview.zip
-[pdf]: https://raw.githubusercontent.com/breezedeus/mac-free-tools/9cd86c5ed1639ef3bea1d8330c93f2e1257d9fa1/FramePDF-v0.8.2.1-macOS.zip
+[memo]: https://github.com/breezedeus/mac-free-tools/releases/download/framememo-v0.3.4/FrameMemo-0.3.4-universal-preview.dmg
+[pdf]: https://github.com/breezedeus/mac-free-tools/releases/download/framepdf-v0.8.2.1/FramePDF-v0.8.2.1-macOS.dmg
 [memo-notes]: https://github.com/breezedeus/mac-free-tools/releases/tag/framememo-v0.3.4
 [pdf-notes]: https://github.com/breezedeus/mac-free-tools/releases/tag/framepdf-v0.8.2.1
-[shot]: https://raw.githubusercontent.com/breezedeus/mac-free-tools/9cd86c5ed1639ef3bea1d8330c93f2e1257d9fa1/FrameShot-v0.1.8-macOS.zip
+[shot]: https://github.com/breezedeus/mac-free-tools/releases/download/frameshot-v0.1.8/FrameShot-v0.1.8-macOS.dmg
 [shot-notes]: https://github.com/breezedeus/mac-free-tools/releases/tag/frameshot-v0.1.8
