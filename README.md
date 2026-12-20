@@ -26,6 +26,8 @@
 
 ### 帧拾 FrameShot
 
+**帧拾是一款免费的 Mac 截图工具，支持标注、贴图和录屏。**
+
 双击 **⌘** 框选屏幕，拖动选区微调范围。把截图标注后复制给同事，或贴在其他窗口上方，边看边操作。还可以截滚动长图、用 Apple 本地文字识别复制图片中的文字，或录制 GIF 和视频。
 
 ![帧拾框选论文页面时的截图选区和标注工具栏](assets/frameshot-preview.png)
@@ -77,6 +79,8 @@ During a meeting, press **Control–Command–3** and drag over a slide. Its tex
 [FrameMemo website](https://framememo.breezedeus.com/) · [Download Preview][memo] · [Release notes and checksum][memo-notes]
 
 ### FrameShot
+
+**FrameShot is a free Mac app for capturing, annotating, and pinning screenshots and recording your screen.**
 
 Double-tap **Command** to select an area and drag to adjust it. Annotate and copy the screenshot or pin it above your work. Capture scrolling pages, extract text with Apple’s on-device OCR, or record a GIF or video.
 
