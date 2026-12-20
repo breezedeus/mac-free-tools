@@ -70,7 +70,7 @@
 
 During a meeting, press **Control–Command–3** and drag over a slide. Its text appears in a floating note where you can add your own thoughts.
 
-![A floating FrameMemo note beside a presentation](assets/framememo-preview.jpg)
+![A floating FrameMemo note beside a presentation](assets/framememo-preview-en.png)
 
 - **Keep the diagram, too.** Press **Control–Command–2** to capture an image alongside your notes.
 - **Find a quote by the words you remember.** Record audio inside a note. Once it’s transcribed, search for a phrase and play back the original recording.
@@ -96,7 +96,7 @@ FramePDF is a free PDF reader and editor for Mac. Translate passages and add hig
 
 Need more room to work through a figure? Press **Shift–Command–N** to insert a blank page after it. Paste a screenshot with **Command–V**, then add text and arrows.
 
-![FramePDF text selection toolbar](assets/framepdf-preview.png)
+![FramePDF text selection toolbar](assets/framepdf-preview-en.png)
 
 *FramePDF interface illustration*
 
