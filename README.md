@@ -4,8 +4,9 @@
 
 | 应用 · App | 用途 · What it does | macOS | 免费下载 · Free download |
 | :--- | :--- | :--- | :--- |
-| <img src="assets/framememo.png" width="32" alt="" align="middle"> **[帧记 FrameMemo](https://framememo.breezedeus.com/)** | Mac 桌面便签的升级版<br>An upgrade to the Mac Stickies experience | 15+ | [v0.3.2 Preview · ZIP][memo] |
-| <img src="assets/framepdf.png" width="32" alt="" align="middle"> **[帧阅 FramePDF](https://p2t.breezedeus.com/tools/framepdf)** | 阅读、批注和编辑 PDF<br>Read, annotate and edit PDFs | 14+ | [v0.8.2 · ZIP][pdf] |
+| <img src="assets/framememo.png" width="32" alt="" align="middle"> **[帧记 FrameMemo](https://framememo.breezedeus.com/)** | Mac 桌面便签的升级版<br>An upgrade to the Mac Stickies experience | 15+ | [v0.3.4 Preview · ZIP][memo] |
+| <img src="assets/framepdf.png" width="32" alt="" align="middle"> **[帧阅 FramePDF](https://p2t.breezedeus.com/tools/framepdf)** | 阅读、批注和编辑 PDF<br>Read, annotate and edit PDFs | 14+ | [v0.8.2.1 · ZIP][pdf] |
+| <img src="assets/frameshot.png" width="32" alt="" align="middle"> **[帧拾 FrameShot](https://p2t.breezedeus.com/tools/frameshot)** | 截图、贴图、识别文字和录屏<br>Capture, pin, extract text and record | 14+ | [v0.1.8 · ZIP][shot] |
 
 ## 中文
 
@@ -39,12 +40,21 @@
 
 [帧阅官网](https://p2t.breezedeus.com/tools/framepdf) · [下载帧阅][pdf] · [更新说明与校验文件][pdf-notes]
 
+### 帧拾 FrameShot
+
+双击 **⌘** 框选屏幕，拖动选区微调范围。把截图标注后复制给同事，或贴在其他窗口上方，边看边操作。还可以截滚动长图、用 Apple 本地文字识别复制图片中的文字，或录制 GIF 和视频。
+
+首次截图需要屏幕录制权限，自动滚动还需辅助功能权限。截图历史默认保存在本机，可在设置中关闭。
+
+[帧拾官网](https://p2t.breezedeus.com/tools/frameshot) · [下载帧拾][shot] · [更新说明与校验文件][shot-notes]
+
 ### 安装前请看
 
-两款应用均支持 Apple 芯片和 Intel Mac。下载 ZIP，解压后将应用拖入「应用程序」文件夹。
+三款应用均支持 Apple 芯片和 Intel Mac。下载 ZIP，解压后将应用拖入「应用程序」文件夹。
 
-- 帧记 Preview 版启用了本地诊断日志。
-- 帧阅 v0.8.2 使用临时签名，未经 Apple 公证。整页和全文翻译需要 macOS 15 或更高版本及相应语言包。
+- 帧拾使用 Developer ID 签名，未经 Apple 公证。
+- 帧记 Preview 版使用临时签名，未经 Apple 公证，启用了本地诊断日志。
+- 帧阅 v0.8.2.1 使用临时签名，未经 Apple 公证。整页和全文翻译需要 macOS 15 或更高版本及相应语言包。
 
 ---
 
@@ -80,19 +90,30 @@ Need more room to work through a figure? Press **Shift–Command–N** to insert
 
 [FramePDF website](https://p2t.breezedeus.com/tools/framepdf) · [Download FramePDF][pdf] · [Release notes and checksum][pdf-notes]
 
+### FrameShot
+
+Double-tap **Command** to select an area and drag to adjust it. Annotate and copy the screenshot or pin it above your work. Capture scrolling pages, extract text with Apple’s on-device OCR, or record a GIF or video.
+
+Allow Screen Recording for capture and Accessibility for automatic scrolling. Local screenshot history is on by default and can be disabled in Settings.
+
+[FrameShot website](https://p2t.breezedeus.com/tools/frameshot) · [Download FrameShot][shot] · [Release notes and checksum][shot-notes]
+
 ### Before you install
 
-Both apps run on Apple silicon and Intel Macs. Unzip the download and drag the app into Applications.
+All three apps run on Apple silicon and Intel Macs. Unzip the download and drag the app into Applications.
 
-- FrameMemo Preview has local diagnostic logging enabled.
-- FramePDF v0.8.2 is ad hoc signed and has not been notarized by Apple. Page and document translation require macOS 15 or later and the relevant language packs.
+- FrameShot is signed with Developer ID and is not notarized.
+- FrameMemo Preview is ad hoc signed, is not notarized and has local diagnostic logging enabled.
+- FramePDF v0.8.2.1 is ad hoc signed and has not been notarized by Apple. Page and document translation require macOS 15 or later and the relevant language packs.
 
 ---
 
 本仓库仅分发应用和校验文件，不含应用源码。<br>
 This repository distributes app builds and checksums only. App source code is not included.
 
-[memo]: https://github.com/breezedeus/mac-free-tools/releases/download/framememo-v0.3.2/FrameMemo-0.3.2-universal-preview.zip
-[pdf]: https://github.com/breezedeus/mac-free-tools/releases/download/framepdf-v0.8.2/FramePDF-v0.8.2-macOS.zip
-[memo-notes]: https://github.com/breezedeus/mac-free-tools/releases/tag/framememo-v0.3.2
-[pdf-notes]: https://github.com/breezedeus/mac-free-tools/releases/tag/framepdf-v0.8.2
+[memo]: https://raw.githubusercontent.com/breezedeus/mac-free-tools/9cd86c5ed1639ef3bea1d8330c93f2e1257d9fa1/FrameMemo-0.3.4-universal-preview.zip
+[pdf]: https://raw.githubusercontent.com/breezedeus/mac-free-tools/9cd86c5ed1639ef3bea1d8330c93f2e1257d9fa1/FramePDF-v0.8.2.1-macOS.zip
+[memo-notes]: https://github.com/breezedeus/mac-free-tools/releases/tag/framememo-v0.3.4
+[pdf-notes]: https://github.com/breezedeus/mac-free-tools/releases/tag/framepdf-v0.8.2.1
+[shot]: https://raw.githubusercontent.com/breezedeus/mac-free-tools/9cd86c5ed1639ef3bea1d8330c93f2e1257d9fa1/FrameShot-v0.1.8-macOS.zip
+[shot-notes]: https://github.com/breezedeus/mac-free-tools/releases/tag/frameshot-v0.1.8
