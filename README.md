@@ -5,7 +5,7 @@
 | 应用 · App | 用途 · What it does | macOS | 免费下载 · Free download |
 | :--- | :--- | :--- | :--- |
 | <img src="assets/framememo.png" width="32" alt="" align="middle"> **[帧记 FrameMemo](https://framememo.breezedeus.com/)** | Mac 桌面便签的升级版<br>An upgrade to the Mac Stickies experience | 15+ | [v0.3.4 Preview · DMG][memo] |
-| <img src="assets/frameshot.png" width="32" alt="" align="middle"> **[帧拾 FrameShot](https://p2t.breezedeus.com/tools/frameshot)** | 截图、贴图、识别文字和录屏<br>Capture, pin, extract text and record | 14+ | [v0.1.8 · DMG][shot] |
+| <img src="assets/frameshot.png" width="32" alt="" align="middle"> **[帧拾 FrameShot](https://p2t.breezedeus.com/tools/frameshot)** | 截图、贴图、识别文字和录屏<br>Capture, pin, extract text and record | 14+ | [v0.2.2 · DMG][shot] |
 | <img src="assets/framepdf.png" width="32" alt="" align="middle"> **[帧阅 FramePDF](https://p2t.breezedeus.com/tools/framepdf)** | 阅读、批注和编辑 PDF<br>Read, annotate and edit PDFs | 14+ | [v0.8.2.1 · DMG][pdf] |
 
 ## 中文
@@ -34,7 +34,7 @@
 
 首次截图需要屏幕录制权限，自动滚动还需辅助功能权限。截图历史默认保存在本机，可在设置中关闭。
 
-[帧拾官网](https://p2t.breezedeus.com/tools/frameshot) · [观看演示（B 站）](https://www.bilibili.com/video/BV1UbUWznEgW) · [下载帧拾][shot] · [更新说明与校验文件][shot-notes]
+[帧拾官网](https://p2t.breezedeus.com/tools/frameshot) · [观看演示（B 站）](https://www.bilibili.com/video/BV1UbUWznEgW) · [下载帧拾][shot] · [更新说明与校验值][shot-notes]
 
 ### 帧阅 FramePDF
 
@@ -123,5 +123,5 @@ This repository distributes app builds and checksums only. App source code is no
 [pdf]: https://github.com/breezedeus/mac-free-tools/releases/download/framepdf-v0.8.2.1/FramePDF-v0.8.2.1-macOS.dmg
 [memo-notes]: https://github.com/breezedeus/mac-free-tools/releases/tag/framememo-v0.3.4
 [pdf-notes]: https://github.com/breezedeus/mac-free-tools/releases/tag/framepdf-v0.8.2.1
-[shot]: https://github.com/breezedeus/mac-free-tools/releases/download/frameshot-v0.1.8/FrameShot-v0.1.8-macOS.dmg
-[shot-notes]: https://github.com/breezedeus/mac-free-tools/releases/tag/frameshot-v0.1.8
+[shot]: https://github.com/breezedeus/mac-free-tools/releases/download/frameshot-v0.2.2/FrameShot-v0.2.2-macOS.dmg
+[shot-notes]: https://github.com/breezedeus/mac-free-tools/releases/tag/frameshot-v0.2.2
