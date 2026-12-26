@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>FrameShot</title><sparkle:bundleIdentifier>com.breezedeus.FrameShot</sparkle:bundleIdentifier><item><title>FrameShot 0.2.2</title><link>https://github.com/breezedeus/mac-free-tools/releases/tag/frameshot-v0.2.2</link><sparkle:version>13</sparkle:version><sparkle:shortVersionString>0.2.2</sparkle:shortVersionString><sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion><enclosure url="https://github.com/breezedeus/mac-free-tools/releases/download/frameshot-v0.2.2/FrameShot-v0.2.2-macOS.dmg" length="7157751" type="application/octet-stream" sparkle:edSignature="a14HoltPGv197bTYzGEhkPBjPXK7bB2vFs+jPakkXW+ZMQN2TjVm7Z2GJbEVj/Lzw1nCmHpen3SObRMdzs2oAA=="></enclosure></item></channel></rss><!-- sparkle-signatures:
+edSignature: JIX8uK8tFPzLX0DQ4uEtnQ2HdhnSBpwIZbHeS7daqo0oT3O36F0Q8BmHN/EK6VHAoYuDleVDap3GH57R/AWcCw==
+length: 1094
+-->
