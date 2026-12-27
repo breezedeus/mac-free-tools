@@ -6,10 +6,9 @@
 | --- | --- | --- |
 | 帧拾 | [frameshot.xml](frameshot.xml) | 0.2.4 |
 | 帧记 | [framememo.xml](framememo.xml) | 0.3.5 |
-| 帧记 Preview | [framememo-preview.xml](framememo-preview.xml) | 0.3.5 |
 | 帧阅 | [framepdf.xml](framepdf.xml) | 0.8.3 |
 
-帧记的两种版本使用独立密钥。首次发布普通版前，其清单为空。Preview 版启用本地诊断日志。
+帧记从 0.3.5 起统一发布正式版。0.3.4 Preview 用户需手动安装一次正式版，之后通过 framememo.xml 获取更新。
 
 ## 维护发布
 
