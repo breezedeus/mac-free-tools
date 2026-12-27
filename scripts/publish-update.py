@@ -16,7 +16,6 @@ ET.register_namespace("sparkle", NS)
 BUNDLE = {"FrameMemo": "com.framememo.mac", "FramePDF": "com.breezedeus.FramePDF"}
 KEYS = {
     "framememo": "Qc2LoKuMNf8o0YHOTxV//vfZOHTVaYShB4MmvgYPb2U=",
-    "framememo-preview": "WdZKAlkbolMJOb44uXbKWxTzQdMQyYRlYwuIctlxQyU=",
     "framepdf": "vWZdYxkwEJ4JvAWv0tOJFp1U79fSwL0x4fFNmEXcqkY=",
 }
 
@@ -45,7 +44,7 @@ def inspect(image, mount, name, channel):
         require(info["SUFeedURL"] == expected and info["SUPublicEDKey"] == KEYS[channel],
                 "Unexpected update channel or public key")
         if name == "FrameMemo":
-            require(info["FrameMemoDiagnosticsEnabled"] == channel.endswith("-preview"), "Wrong variant")
+            require(info["FrameMemoDiagnosticsEnabled"] is False, "Release builds must disable diagnostics")
         return info
     finally:
         run("hdiutil", "detach", "-quiet", mount)
@@ -65,17 +64,16 @@ def make_feed(path, name, channel, signer, image, info, url, page):
                 return tuple(map(int, value.split(".")))
             require(parts(version) > parts(old_version) and parts(build) > parts(old_build),
                     "Increase both the marketing version and build number")
-    account = BUNDLE[name] + (".preview" if channel.endswith("-preview") else "")
+    account = BUNDLE[name]
     sign = [signer, "--account", account]
     signature = run(*sign, "-p", image)
     run("swift", ROOT / "scripts/verify-update.swift", KEYS[channel], signature, image)
     rss = ET.Element("rss", version="2.0")
     feed = ET.SubElement(rss, "channel")
-    title = name + (" Preview" if channel.endswith("-preview") else "")
-    ET.SubElement(feed, "title").text = title
+    ET.SubElement(feed, "title").text = name
     ET.SubElement(feed, f"{{{NS}}}bundleIdentifier").text = BUNDLE[name]
     item = ET.SubElement(feed, "item")
-    ET.SubElement(item, "title").text = f"{title} {version}"
+    ET.SubElement(item, "title").text = f"{name} {version}"
     ET.SubElement(item, "link").text = page
     for key, value in [("version", build), ("shortVersionString", version),
                        ("minimumSystemVersion", info["LSMinimumSystemVersion"])]:
@@ -89,18 +87,21 @@ def make_feed(path, name, channel, signer, image, info, url, page):
 
 def update_readme(name, version, url, page):
     label = "memo" if name == "FrameMemo" else "pdf"
-    suffix = " Preview" if label == "memo" else ""
+    suffix = "(?: Preview)?" if label == "memo" else ""
     text = (ROOT / "README.md").read_text()
     for pattern, replacement in [
-        (rf"\[v[\d.]+{suffix} · DMG\]\[{label}\]", f"[v{version}{suffix} · DMG][{label}]"),
+        (rf"\[v[\d.]+{suffix} · DMG\]\[{label}\]", f"[v{version} · DMG][{label}]"),
         (rf"^\[{label}\]: .*", f"[{label}]: {url}"),
         (rf"^\[{label}-notes\]: .*", f"[{label}-notes]: {page}"),
     ]:
         text, count = re.subn(pattern, replacement, text, flags=re.MULTILINE)
         require(count == 1, "Unexpected download table format")
     if label == "memo":
-        return text.replace("帧记 Preview 版使用临时签名，未经 Apple 公证", "帧记 Preview 版使用 Developer ID 签名").replace(
-            "FrameMemo Preview is ad hoc signed, is not notarized and", "FrameMemo Preview is signed with Developer ID and")
+        return (text.replace("[下载 Preview 版][memo]", "[下载帧记][memo]")
+                .replace("[Download Preview][memo]", "[Download FrameMemo][memo]")
+                .replace("帧记 Preview 版使用临时签名，未经 Apple 公证，启用了本地诊断日志。", "帧记使用 Developer ID 签名。")
+                .replace("FrameMemo Preview is ad hoc signed, is not notarized and has local diagnostic logging enabled.",
+                         "FrameMemo is signed with Developer ID."))
     return text.replace("帧阅 v0.8.2.1 使用临时签名，未经 Apple 公证。", "帧阅使用 Developer ID 签名。").replace(
         "FramePDF v0.8.2.1 is ad hoc signed and has not been notarized by Apple.", "FramePDF is signed with Developer ID.")
 
@@ -116,30 +117,25 @@ def publish(args, work):
         run("git", "pull", "--ff-only")
     tag = f"{name.lower()}-v{version}"
     page = f"https://github.com/{REPO}/releases/tag/{tag}"
-    variants = [("", f"FramePDF-v{version}-macOS")] if name == "FramePDF" else [
-        (suffix, f"FrameMemo-{version}-universal{suffix}") for suffix in ("", "-preview")]
-    files, feeds, links = [], [], []
-    for suffix, stem in variants:
-        image = args.directory / (stem + ".dmg")
-        checksum = args.directory / (image.name + ".sha256")
-        require(checksum.read_text().split() == [hashlib.sha256(image.read_bytes()).hexdigest(), image.name],
-                f"Checksum mismatch for {image.name}")
-        channel = name.lower() + suffix
-        info = inspect(image, work / "mount", name, channel)
-        require(info["CFBundleShortVersionString"] == version, "Wrong DMG version")
-        url = f"https://github.com/{REPO}/releases/download/{tag}/{image.name}"
-        feed = work / (channel + ".xml")
-        make_feed(feed, name, channel, args.signer, image, info, url, page)
-        feeds.append(feed)
-        files.extend([image, checksum])
-        label = "Preview" if suffix else name
-        links.append(f"[下载 · Download {label} DMG]({url}) · [SHA-256]({url}.sha256)")
+    stem = f"FramePDF-v{version}-macOS" if name == "FramePDF" else f"FrameMemo-{version}-universal"
+    image = args.directory / (stem + ".dmg")
+    checksum = args.directory / (image.name + ".sha256")
+    require(checksum.read_text().split() == [hashlib.sha256(image.read_bytes()).hexdigest(), image.name],
+            f"Checksum mismatch for {image.name}")
+    channel = name.lower()
+    info = inspect(image, work / "mount", name, channel)
+    require(info["CFBundleShortVersionString"] == version, "Wrong DMG version")
+    url = f"https://github.com/{REPO}/releases/download/{tag}/{image.name}"
+    feed = work / (channel + ".xml")
+    make_feed(feed, name, channel, args.signer, image, info, url, page)
+    files = [image, checksum]
+    link = f"[下载 · Download {name} DMG]({url}) · [SHA-256]({url}.sha256)"
     readme = update_readme(name, version, url, page)
-    print("Verified", *feeds)
+    print("Verified", feed)
     if not args.publish:
         return
     notes = work / "release.md"
-    notes.write_text("\n\n".join(links) + "\n\n" + args.notes.read_text())
+    notes.write_text(link + "\n\n" + args.notes.read_text())
     releases = json.loads(run("gh", "api", "--paginate", "--slurp", f"repos/{REPO}/releases?per_page=100"))
     if not any(r["tag_name"] == tag for batch in releases for r in batch):
         title = "帧记 FrameMemo" if name == "FrameMemo" else "帧阅 FramePDF"
@@ -151,12 +147,11 @@ def publish(args, work):
     for file in files:
         require(assets[file.name]["digest"] == "sha256:" + hashlib.sha256(file.read_bytes()).hexdigest(),
                 f"Remote asset mismatch for {file.name}")
-    for feed in feeds:
-        (ROOT / "appcast" / feed.name).write_bytes(feed.read_bytes())
+    (ROOT / "appcast" / feed.name).write_bytes(feed.read_bytes())
     (ROOT / "README.md").write_text(readme)
     if run("git", "status", "--porcelain"):
         run("git", "commit", "-m", f"Publish {name} {version}", "--", "README.md",
-            *["appcast/" + feed.name for feed in feeds])
+            "appcast/" + feed.name)
     run("git", "push", "origin", "HEAD:main")
     print(page)
 
