@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>FrameMemo Preview</title><sparkle:bundleIdentifier>com.framememo.mac</sparkle:bundleIdentifier><item><title>FrameMemo Preview 0.3.4</title><link>https://github.com/breezedeus/mac-free-tools/releases/tag/framememo-v0.3.4</link><sparkle:version>173</sparkle:version><sparkle:shortVersionString>0.3.4</sparkle:shortVersionString><sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion><enclosure url="https://github.com/breezedeus/mac-free-tools/releases/download/framememo-v0.3.4/FrameMemo-0.3.4-universal-preview.dmg" length="8789934" type="application/octet-stream" sparkle:edSignature="O4rlBAdTSaXvAtp8Ds6rWnEsdgl1Sk0t8yQtY27b1+DV+Kwv045wUlSuk0VO3O6LQpDt5RoO14vnyom/qeilBA=="></enclosure></item></channel></rss><!-- sparkle-signatures:
+edSignature: 4ZyU0guky6N3iu02lp6OorNQkDikL+yC/uLX12nvCFI5DLBVKqjaYaf02810huncEN6ZWQVtvy/WBR9T8DbHDg==
+length: 1115
+-->

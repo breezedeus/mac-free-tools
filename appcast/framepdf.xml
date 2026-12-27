@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>FramePDF</title><sparkle:bundleIdentifier>com.breezedeus.FramePDF</sparkle:bundleIdentifier><item><title>FramePDF 0.8.2.1</title><link>https://github.com/breezedeus/mac-free-tools/releases/tag/framepdf-v0.8.2.1</link><sparkle:version>27</sparkle:version><sparkle:shortVersionString>0.8.2.1</sparkle:shortVersionString><sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion><enclosure url="https://github.com/breezedeus/mac-free-tools/releases/download/framepdf-v0.8.2.1/FramePDF-v0.8.2.1-macOS.dmg" length="2591403" type="application/octet-stream" sparkle:edSignature="zyLoDwCeZvU7bULf3keZZTy9XgOh/F4+RYZcXHh2Aa0U9PV0LAOrMHStoSC67VlyCXsBwJ5zgX9ypkhGVJIgAg=="></enclosure></item></channel></rss><!-- sparkle-signatures:
+edSignature: FSQkOxh4aV3Tw/4JBZeaNEoi7jxJ7giyNYlnrjw9GTU1LwCjht5tBsamMdY+Z/K6PiqdtXYir+H2mFxXN0UyBg==
+length: 1098
+-->
