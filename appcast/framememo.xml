@@ -1,0 +1,6 @@
+<?xml version="1.0"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>FrameMemo</title><sparkle:bundleIdentifier>com.framememo.mac</sparkle:bundleIdentifier></channel></rss><!-- sparkle-signatures:
+edSignature: cxXv8K8/gv9DBPHYsmUj+Id6Sn3tkS06sMh/vPXyT2aJi7YUB8eReiaT77TKhMolsJFArQ/txZ0zEUq74gQ3BA==
+length: 463
+-->
