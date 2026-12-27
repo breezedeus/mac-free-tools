@@ -4,7 +4,7 @@
 
 | 应用 · App | 用途 · What it does | macOS | 免费下载 · Free download |
 | :--- | :--- | :--- | :--- |
-| <img src="assets/framememo.png" width="32" alt="" align="middle"> **[帧记 FrameMemo](https://framememo.breezedeus.com/)** | Mac 桌面便签的升级版<br>An upgrade to the Mac Stickies experience | 15+ | [v0.3.4 Preview · DMG][memo] |
+| <img src="assets/framememo.png" width="32" alt="" align="middle"> **[帧记 FrameMemo](https://framememo.breezedeus.com/)** | Mac 桌面便签的升级版<br>An upgrade to the Mac Stickies experience | 15+ | [v0.3.5 · DMG][memo] |
 | <img src="assets/frameshot.png" width="32" alt="" align="middle"> **[帧拾 FrameShot](https://p2t.breezedeus.com/tools/frameshot)** | 截图、贴图、识别文字和录屏<br>Capture, pin, extract text and record | 14+ | [v0.2.4 · DMG][shot] |
 | <img src="assets/framepdf.png" width="32" alt="" align="middle"> **[帧阅 FramePDF](https://p2t.breezedeus.com/tools/framepdf)** | 阅读、批注和编辑 PDF<br>Read, annotate and edit PDFs | 14+ | [v0.8.3 · DMG][pdf] |
 
@@ -22,7 +22,7 @@
 - **只记得会上说过的一句话？** 在笔记里插入录音，转写完成后就能按关键词找到那段话，点开重听。
 - **想换个编辑器？** 笔记是本地 Markdown 文件，图片和录音保存在同一个资料库里。也可以通过 iCloud Drive 在多台 Mac 间同步。
 
-[帧记官网](https://framememo.breezedeus.com/) · [观看演示（B 站）](https://www.bilibili.com/video/BV12aUWzEEr8) · [下载 Preview 版][memo] · [更新说明与校验文件][memo-notes]
+[帧记官网](https://framememo.breezedeus.com/) · [观看演示（B 站）](https://www.bilibili.com/video/BV12aUWzEEr8) · [下载帧记][memo] · [更新说明与校验文件][memo-notes]
 
 ### 帧拾 FrameShot
 
@@ -57,7 +57,7 @@
 三款应用均支持 Apple 芯片和 Intel Mac。打开 DMG，将应用拖入「应用程序」文件夹。
 
 - 帧拾使用 Developer ID 签名，未经 Apple 公证。
-- 帧记 Preview 版使用临时签名，未经 Apple 公证，启用了本地诊断日志。
+- 帧记使用 Developer ID 签名。
 - 帧阅使用 Developer ID 签名。整页和全文翻译需要 macOS 15 或更高版本及相应语言包。
 
 ---
@@ -76,7 +76,7 @@ During a meeting, press **Control–Command–3** and drag over a slide. Its tex
 - **Find a quote by the words you remember.** Record audio inside a note. Once it’s transcribed, search for a phrase and play back the original recording.
 - **Use your favorite editor.** Notes live on your Mac as Markdown files, with images and audio in the same library. You can sync the library across Macs using iCloud Drive.
 
-[FrameMemo website](https://framememo.breezedeus.com/) · [Watch demo on YouTube](https://youtu.be/lEbqTwie8I0) · [Download Preview][memo] · [Release notes and checksum][memo-notes]
+[FrameMemo website](https://framememo.breezedeus.com/) · [Watch demo on YouTube](https://youtu.be/lEbqTwie8I0) · [Download FrameMemo][memo] · [Release notes and checksum][memo-notes]
 
 ### FrameShot
 
@@ -111,7 +111,7 @@ Need more room to work through a figure? Press **Shift–Command–N** to insert
 All three apps run on Apple silicon and Intel Macs. Open the DMG and drag the app into Applications.
 
 - FrameShot is signed with Developer ID and is not notarized.
-- FrameMemo Preview is ad hoc signed, is not notarized and has local diagnostic logging enabled.
+- FrameMemo is signed with Developer ID.
 - FramePDF is signed with Developer ID. Page and document translation require macOS 15 or later and the relevant language packs.
 
 ---
@@ -119,9 +119,9 @@ All three apps run on Apple silicon and Intel Macs. Open the DMG and drag the ap
 本仓库仅分发应用和校验文件，不含应用源码。<br>
 This repository distributes app builds and checksums only. App source code is not included.
 
-[memo]: https://github.com/breezedeus/mac-free-tools/releases/download/framememo-v0.3.4/FrameMemo-0.3.4-universal-preview.dmg
+[memo]: https://github.com/breezedeus/mac-free-tools/releases/download/framememo-v0.3.5/FrameMemo-0.3.5-universal.dmg
 [pdf]: https://github.com/breezedeus/mac-free-tools/releases/download/framepdf-v0.8.3/FramePDF-v0.8.3-macOS.dmg
-[memo-notes]: https://github.com/breezedeus/mac-free-tools/releases/tag/framememo-v0.3.4
+[memo-notes]: https://github.com/breezedeus/mac-free-tools/releases/tag/framememo-v0.3.5
 [pdf-notes]: https://github.com/breezedeus/mac-free-tools/releases/tag/framepdf-v0.8.3
 [shot]: https://github.com/breezedeus/mac-free-tools/releases/download/frameshot-v0.2.4/FrameShot-v0.2.4-macOS.dmg
 [shot-notes]: https://github.com/breezedeus/mac-free-tools/releases/tag/frameshot-v0.2.4
