@@ -4,7 +4,7 @@
 
 | 应用 · App | 用途 · What it does | macOS | 免费下载 · Free download |
 | :--- | :--- | :--- | :--- |
-| <img src="assets/framememo.png" width="32" alt="" align="middle"> **[帧记 FrameMemo](https://framememo.breezedeus.com/)** | Mac 桌面便签的升级版<br>An upgrade to the Mac Stickies experience | 15+ | [v0.3.5 · DMG][memo] |
+| <img src="assets/framememo.png" width="32" alt="" align="middle"> **[帧记 FrameMemo](https://framememo.breezedeus.com/)** | Mac 桌面便签的升级版<br>An upgrade to the Mac Stickies experience | 15+ | [v0.3.6 · DMG][memo] |
 | <img src="assets/frameshot.png" width="32" alt="" align="middle"> **[帧拾 FrameShot](https://p2t.breezedeus.com/tools/frameshot)** | 截图、贴图、识别文字和录屏<br>Capture, pin, extract text and record | 14+ | [v0.2.5 · DMG][shot] |
 | <img src="assets/framepdf.png" width="32" alt="" align="middle"> **[帧阅 FramePDF](https://p2t.breezedeus.com/tools/framepdf)** | 阅读、批注和编辑 PDF<br>Read, annotate and edit PDFs | 14+ | [v0.8.3 · DMG][pdf] |
 
@@ -119,9 +119,9 @@ All three apps run on Apple silicon and Intel Macs. Open the DMG and drag the ap
 本仓库仅分发应用和校验文件，不含应用源码。<br>
 This repository distributes app builds and checksums only. App source code is not included.
 
-[memo]: https://github.com/breezedeus/mac-free-tools/releases/download/framememo-v0.3.5/FrameMemo-0.3.5-universal.dmg
+[memo]: https://github.com/breezedeus/mac-free-tools/releases/download/framememo-v0.3.6/FrameMemo-0.3.6-universal.dmg
 [pdf]: https://github.com/breezedeus/mac-free-tools/releases/download/framepdf-v0.8.3/FramePDF-v0.8.3-macOS.dmg
-[memo-notes]: https://github.com/breezedeus/mac-free-tools/releases/tag/framememo-v0.3.5
+[memo-notes]: https://github.com/breezedeus/mac-free-tools/releases/tag/framememo-v0.3.6
 [pdf-notes]: https://github.com/breezedeus/mac-free-tools/releases/tag/framepdf-v0.8.3
 [shot]: https://github.com/breezedeus/mac-free-tools/releases/download/frameshot-v0.2.5/FrameShot-v0.2.5-macOS.dmg
 [shot-notes]: https://github.com/breezedeus/mac-free-tools/releases/tag/frameshot-v0.2.5
