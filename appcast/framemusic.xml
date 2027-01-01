@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>FrameMusic</title>
+    <sparkle:bundleIdentifier>com.breezedeus.FrameMusic</sparkle:bundleIdentifier>
+    <item>
+      <title>帧乐 0.3.1</title>
+      <sparkle:version>4</sparkle:version>
+      <sparkle:shortVersionString>0.3.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/breezedeus/mac-free-tools/releases/download/framemusic-v0.3.1/FrameMusic-v0.3.1-macOS.dmg" length="2198581" type="application/octet-stream" sparkle:edSignature="3PA8upwuRp4a/y5EEv6fpq34xpOU34uYP4S9HPOUhDklMdAxkYP+Hmych1GZhEEVW193R10NCHEl42T9Ei2YCg=="></enclosure>
+    </item>
+  </channel>
+</rss><!-- sparkle-signatures:
+edSignature: QpazOZqVgnLITiyxIaW4y1oB/wA0NYwf2A9L2Mm+36w+UzPjwdvzbJSnNYeeLEspIWzKHgbYLWp+qVusr83JBQ==
+length: 1069
+-->
